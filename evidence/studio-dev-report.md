@@ -1,5 +1,16 @@
 # Carbon Window Receipt: Hosted Test Report
 
+## Owner-wallet deployment (14 December 2026)
+
+Redeployed the same source on GenLayer Studio Dev (chain ID 61997) from `0x02f41adcBE38ec1268b44bBC2f84aDe008Cf0dB7`. Use this [contract address](https://explorer-studio-dev.genlayer.com/address/0x4cA4b412028Cd7C588012790F01345653D8a60bC) for the owner-wallet instance. The deployment receipt contained the same 7,243 source bytes with the SHA-256 above.
+
+- [Deployment transaction](https://explorer-studio-dev.genlayer.com/tx/0x18e04e36b17dd19b41d12175af99e213c7a4e260c45a34ea3906685742bb2022): FINALIZED / SUCCESS; `slot_limit=225`, `max_average=224`, `min_run=4`.
+- [Attestation transaction](https://explorer-studio-dev.genlayer.com/tx/0xc294dc5b22c9132b4b505acaad1f1957eedc0735d326daeee5fbd3fd92b6fb0c): FINALIZED / SUCCESS, majority agreement. A Finalized-state `current("2025-01-15")` read reproduced revision 1 with the same digest above: 48 actual readings, mean 223.27 gCO₂/kWh, longest qualifying run 11 slots, `policy_met=true`.
+
+This is a verified preview-network deployment. No Portal submission or Portal credit is claimed.
+
+## Initial faucet-account trial
+
 **Network:** GenLayer Studio Dev, chain ID 61997. Test account funded by the Studio faucet; no mainnet funds. This report is not a Portal submission or proof of Portal eligibility.
 
 **Contract:** 0x12f32b4Ea48E35e7Fa9b8adca6191446F052E76C
