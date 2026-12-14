@@ -1,0 +1,42 @@
+{
+  "contract_sha256": "24cd65d875c7c565c50e918a538ed4e1f67e02fabe05df11afa3550bacb48160",
+  "direct_mode": {
+    "passed": 22,
+    "genlayer_test": "0.30.2",
+    "sdk_bundle": "v0.6.0-rc19",
+    "closure_pickling_checked": true
+  },
+  "ast_lint": {
+    "passed": true,
+    "checks": 3
+  },
+  "full_linter_sdk_validation": "Not verified: the linter expects .tar runners; the v0.6.0-rc19 SDK bundle uses .zip runners.",
+  "glsim": {
+    "validators": 5,
+    "all_agreed": true,
+    "mode": "local; mock data",
+    "finalized": [
+      "deploy",
+      "initial receipt",
+      "correction",
+      "idempotent retry"
+    ],
+    "post_finalization_reads": true
+  },
+  "historical_source": {
+    "url": "https://api.carbonintensity.org.uk/intensity/2025-01-15T00:00Z/2025-01-16T00:00Z",
+    "replayed_observation": {
+      "count_at_or_below_limit": 22,
+      "day": "2025-01-15",
+      "digest": "538770c9d1f9493197744772d72c1f363d987cba923761faccc7b6ee12f8acd7",
+      "earliest_longest_start_slot": 0,
+      "longest_run_slots": 11,
+      "peak_g_per_kwh": 249,
+      "policy_met": true,
+      "slots": 48,
+      "sum_g_per_kwh": 10717
+    }
+  },
+  "public_deployment": false,
+  "portal_submitted": false
+}
